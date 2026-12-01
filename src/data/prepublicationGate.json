@@ -609,6 +609,58 @@
       ],
       "observations": [],
       "certificateDigest": "af16b976b50daf630cfec4e9e096c2d264d33979b29299e0ee8770d3dbcfb79d"
+    },
+    "outfit-photo-check-neckline-hair-overlap": {
+      "schemaVersion": 1,
+      "domain": "clothoffai.fun",
+      "slug": "outfit-photo-check-neckline-hair-overlap",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:18:48.000Z",
+      "activationAt": "2027-01-07T16:18:48.000Z",
+      "contentSha256": "02684f5e8c264dc02e58094610a74bd4101484e4291eb8014552cc8f0727257b",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:42:30.411Z",
+      "factsCheckedAt": "2026-12-01T09:42:30.411Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "adobe.com — portrait photography.html",
+          "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html",
+          "checkedAt": "2026-12-01T08:53:23.633Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/outfit-photo-check-neckline-hair-overlap.json",
+              "sha256": "10fb028c27c5e92080543f985bedcf6ce58df8d452fc4da31cb29401793b007e"
+            }
+          ]
+        },
+        {
+          "name": "helpx.adobe.com — make improved hair selections.html",
+          "url": "https://helpx.adobe.com/in/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html",
+          "checkedAt": "2026-12-01T08:54:12.954Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/outfit-photo-check-neckline-hair-overlap.json",
+              "sha256": "10fb028c27c5e92080543f985bedcf6ce58df8d452fc4da31cb29401793b007e"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "b6f43752111e9c72f94e37e06f02a59658b95a89b69801de6cfc64aa0b04de4f"
     }
   },
   "activationReceipts": {

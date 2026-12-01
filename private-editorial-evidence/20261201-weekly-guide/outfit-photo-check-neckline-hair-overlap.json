@@ -1,0 +1,54 @@
+{
+  "domain": "clothoffai.fun",
+  "slug": "outfit-photo-check-neckline-hair-overlap",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:18:48.000Z",
+  "reviewedAt": "2026-12-01T09:42:30.411Z",
+  "contentSha256": "02684f5e8c264dc02e58094610a74bd4101484e4291eb8014552cc8f0727257b",
+  "readerTask": "Compare your original and edited photo at a collar or scarf where hair and fabric overlap, then decide how much to retouch.",
+  "sources": [
+    {
+      "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html",
+      "note": "Adobe discusses choices that make a subject recognizable in a portrait.",
+      "checkedAt": "2026-12-01T08:53:23.633Z",
+      "name": "adobe.com — portrait photography.html"
+    },
+    {
+      "url": "https://helpx.adobe.com/in/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html",
+      "note": "Adobe documents refining the boundary of a hair selection.",
+      "checkedAt": "2026-12-01T08:54:12.954Z",
+      "name": "helpx.adobe.com — make improved hair selections.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "clothoffai.fun",
+    "slug": "outfit-photo-check-neckline-hair-overlap",
+    "guideSha256": "9f322008584a2d954aac8df650e55600b0eeb8a69dfa606bf49bbcba4bc5cdce",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Tracks one strand across a clothed garment edge and checks it again at actual output size, using a permitted photo.",
+    "checkedAt": "2026-12-01T09:08:45.786Z",
+    "sourceUrls": [
+      "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html",
+      "https://helpx.adobe.com/in/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "ask-permission-before-sharing-outfit-mockup",
+      "clothed-outfit-color-adjustment-mask-skin",
+      "clothoff-ai-vs-ai-outfit-changer"
+    ]
+  },
+  "illustration": {
+    "alt": "Two detail views compare how a strand of hair crosses the collar before and after a coat edit.",
+    "sha256": "8da1d07e6323a377413249172c7b52e59089a223749a0d464c7290924a4e4f85",
+    "path": "public/assets/editorial-outfit-photo-check-neckline-hair-overlap.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-5a7914c3-721b-42ee-be46-c37b52ad36b9.png",
+    "checkedAt": "2026-12-01T09:27:52.200677+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

@@ -308,6 +308,31 @@
           "https://helpx.adobe.com/photoshop/desktop/adjust-color/selective-color-adjustments/replace-object-colors-by-applying-a-hue-or-saturation-adjustment.html"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "outfit-photo-check-neckline-hair-overlap",
+      "title": "Clothed Outfit Mockups: Check Hair Overlapping a Collar",
+      "readerQuestion": "Clothed Outfit Mockups: Check Hair Overlapping a Collar",
+      "releaseAt": "2027-01-07T16:18:48.000Z",
+      "notBefore": "2027-01-07T16:18:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "02684f5e8c264dc02e58094610a74bd4101484e4291eb8014552cc8f0727257b",
+      "wordCount": 214,
+      "editorialIntent": "Compare your original and edited photo at a collar or scarf where hair and fabric overlap, then decide how much to retouch.",
+      "sources": [
+        [
+          "adobe.com — portrait photography.html",
+          "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html"
+        ],
+        [
+          "helpx.adobe.com — make improved hair selections.html",
+          "https://helpx.adobe.com/in/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
