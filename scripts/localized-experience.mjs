@@ -15,7 +15,7 @@ export const calls={
 const ancestors=n=>{const a=[];while(n?.parent){n=n.parent;a.push(n)}return a};
 const cls=n=>n.attributes?.class??'';
 const descendants=n=>{const a=[];walkSync(n,x=>{if(x.type===1)a.push(x)});return a};
-const promo=n=>n.name==='a'&&/^https:\/\/(?:lustseed\.com\/|lustseed\.com\/)$/.test(n.attributes.href??'');
+const promo=n=>n.name==='a'&&/^https:\/\/(?:lustseed\.com\/\?utm_source=clothoffai\.fun|lustseed\.com\/\?utm_source=clothoffai\.fun)$/.test(n.attributes.href??'');
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 const englishLayoutRepairs={
  'swipeyai.fun':'@media(max-width:640px){.site-header .menu-button{position:static;grid-column:2}.site-header .brand{max-width:100%;width:max-content}}',
@@ -50,7 +50,7 @@ export async function applyLocalizedExperience(out,config){
   const heroPromos=hero?descendants(hero).filter(promo):[];
   const extra=new Set(heroPromos.slice(1));
   if(hero&&!heroPromos.length){const heading=descendants(hero).find(n=>n.name==='h1'),lead=heading.parent.children.find(n=>n.name==='p')??heading;
-   edits.push({start:lead.loc[1].end,end:lead.loc[1].end,value:`<p class="localized-primary-action"><a href="${config.domain==='playboxai.fun'?'https://lustseed.com/':'https://lustseed.com/'}" target="_blank" rel="nofollow noopener noreferrer">${escape(calls[lang][choice])} <span aria-hidden="true">↗</span></a></p>`});
+   edits.push({start:lead.loc[1].end,end:lead.loc[1].end,value:`<p class="localized-primary-action"><a href="${config.domain==='playboxai.fun'?'https://lustseed.com/?utm_source=clothoffai.fun':'https://lustseed.com/?utm_source=clothoffai.fun'}" target="_blank" rel="nofollow noopener noreferrer">${escape(calls[lang][choice])} <span aria-hidden="true">↗</span></a></p>`});
   }
   for(const node of nodes){if(extra.has(node)){remove(node);continue}
    if(promo(node)){
