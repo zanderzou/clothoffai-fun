@@ -661,6 +661,73 @@
       ],
       "observations": [],
       "certificateDigest": "b6f43752111e9c72f94e37e06f02a59658b95a89b69801de6cfc64aa0b04de4f"
+    },
+    "outfit-mockup-compare-two-trouser-hemlines-same-photo": {
+      "schemaVersion": 1,
+      "domain": "clothoffai.fun",
+      "slug": "outfit-mockup-compare-two-trouser-hemlines-same-photo",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:18:48.000Z",
+      "activationAt": "2027-01-14T16:18:48.000Z",
+      "contentSha256": "b8d007420b4d4a37bcf225de137a742fb2a56ea9e3126774fd46d07cd7e33ff2",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:22:04.141Z",
+      "factsCheckedAt": "2026-12-12T03:22:04.141Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Google Shopping: How Try-On works",
+          "url": "https://support.google.com/googleshopping/answer/16253678?hl=en",
+          "checkedAt": "2026-12-12T03:13:06.607Z",
+          "supports": "Outfit try-on visualizations have limitations and do not determine exact fit.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/outfit-mockup-compare-two-trouser-hemlines-same-photo.json",
+              "sha256": "579c798ebad811aae5fe16f07cdabda088501ec6e124107e255f2169145de83a"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Photoshop: Add and edit layer masks",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html",
+          "checkedAt": "2026-12-12T03:13:06.607Z",
+          "supports": "Editable masks allow visual adjustments and preserve the underlying image.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/outfit-mockup-compare-two-trouser-hemlines-same-photo.json",
+              "sha256": "579c798ebad811aae5fe16f07cdabda088501ec6e124107e255f2169145de83a"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Portrait Photography",
+          "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html",
+          "checkedAt": "2026-12-12T03:13:06.607Z",
+          "supports": "Viewpoint and lens perspective influence how a person appears.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/outfit-mockup-compare-two-trouser-hemlines-same-photo.json",
+              "sha256": "579c798ebad811aae5fe16f07cdabda088501ec6e124107e255f2169145de83a"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "8115f68c269b3631d2b755b561b8cc62c5a2d2ad6c7555d044fb9dd7e01d9cef"
     }
   },
   "activationReceipts": {

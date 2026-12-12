@@ -333,6 +333,35 @@
           "https://helpx.adobe.com/in/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "outfit-mockup-compare-two-trouser-hemlines-same-photo",
+      "title": "Compare Two Trouser Hemlines in One Fully Clothed Outfit Photo",
+      "readerQuestion": "How can I compare two trouser lengths in an outfit mockup without treating the image as a sizing measurement?",
+      "releaseAt": "2027-01-14T16:18:48.000Z",
+      "notBefore": "2027-01-14T16:18:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "b8d007420b4d4a37bcf225de137a742fb2a56ea9e3126774fd46d07cd7e33ff2",
+      "wordCount": 1023,
+      "editorialIntent": "Use a controlled, consent-first outfit comparison to assess where a hem appears to land, while keeping approximate visual placement separate from real garment fit.",
+      "sources": [
+        [
+          "Google Shopping: How Try-On works",
+          "https://support.google.com/googleshopping/answer/16253678?hl=en"
+        ],
+        [
+          "Adobe Photoshop: Add and edit layer masks",
+          "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html"
+        ],
+        [
+          "Adobe Portrait Photography",
+          "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

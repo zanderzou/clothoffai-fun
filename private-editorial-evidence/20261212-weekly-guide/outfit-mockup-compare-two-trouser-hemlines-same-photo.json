@@ -1,0 +1,52 @@
+{
+  "domain": "clothoffai.fun",
+  "slug": "outfit-mockup-compare-two-trouser-hemlines-same-photo",
+  "reviewedAt": "2026-12-12T03:22:04.141Z",
+  "releaseAt": "2027-01-14T16:18:48.000Z",
+  "contentSha256": "b8d007420b4d4a37bcf225de137a742fb2a56ea9e3126774fd46d07cd7e33ff2",
+  "bodyWords": 1023,
+  "sources": [
+    {
+      "name": "Google Shopping: How Try-On works",
+      "url": "https://support.google.com/googleshopping/answer/16253678?hl=en",
+      "checkedAt": "2026-12-12T03:13:06.607Z",
+      "supports": "Outfit try-on visualizations have limitations and do not determine exact fit."
+    },
+    {
+      "name": "Adobe Photoshop: Add and edit layer masks",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html",
+      "checkedAt": "2026-12-12T03:13:06.607Z",
+      "supports": "Editable masks allow visual adjustments and preserve the underlying image."
+    },
+    {
+      "name": "Adobe Portrait Photography",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html",
+      "checkedAt": "2026-12-12T03:13:06.607Z",
+      "supports": "Viewpoint and lens perspective influence how a person appears."
+    }
+  ],
+  "editorialReview": {
+    "bodyWordCount": 1023,
+    "standard": "portfolio-basic-quality-20261027",
+    "scores": {
+      "intent": 4,
+      "facts": 4,
+      "independentValue": 4,
+      "image": 4,
+      "readability": 4,
+      "delivery": 4
+    },
+    "basis": "Consent-first controlled comparison uses a fully clothed original, fixed camera and shoes, visible anchors, and a clear boundary around measurements.",
+    "exampleType": "Original illustrative example",
+    "productTestClaims": false,
+    "remainingChecks": "Native site integration, desktop/mobile rendering, and publication verification."
+  },
+  "readerTask": "How can I compare two trouser lengths in an outfit mockup without treating the image as a sizing measurement?",
+  "illustration": {
+    "path": "public/assets/editorial-outfit-mockup-compare-two-trouser-hemlines-same-photo.webp",
+    "sha256": "e45dc4130540472d82231f4c8232f0876502e1d3274dd0553337fa6e1f8da49e",
+    "alt": "Two drawings compare trouser cuffs relative to the same visible shoes in otherwise identical frames.",
+    "originalSha256": "5e0198714963996759290d848418846050276141adc864992178f90207a9f4a8"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
