@@ -11,7 +11,7 @@ const iconName = index % 3 === 0 ? "shield" : index % 3 === 1 ? "dress" : "spark
     {!compact && <div class="post-art"><span>0{index + 1}</span><div class="post-orbit"></div><Icon name={iconName} /></div>}
     <div class="post-body">
       <div class="post-meta"><span>{post.data.category}</span>{compact && <span>{post.data.readTime}</span>}</div>
-      <h3>{post.data.title}</h3><p>{post.data.description}</p><strong>Read comparison <Icon name="arrow" /></strong>
+      {Astro.url.pathname === "/blog/" && <small><time datetime={post.data.publishDate.toISOString().slice(0,10)}>{post.data.publishDate.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})}</time></small>}<h3>{post.data.title}</h3><p>{post.data.description}</p><strong>Read comparison <Icon name="arrow" /></strong>
     </div>
   </a>
 </article>

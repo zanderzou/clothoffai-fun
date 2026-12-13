@@ -20,7 +20,7 @@ const { Content } = await render(post);
 const related = posts.filter((item) => item.id !== post.id).slice(0, 2);
 const path = `/blog/${post.id}/`;
 const published = post.data.publishDate.toISOString();
-const modified = post.data.updatedDate.toISOString();
+const modified = (post.data.updatedDate > post.data.publishDate ? post.data.updatedDate : post.data.publishDate).toISOString();
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -61,7 +61,7 @@ const UtilityContent=isUtility?(await renderUtilityPost(utilityPost)).Content:nu
     <header class="article-header">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page">{post.data.category}</span></nav>
       <a class="back-link" href="/blog/">← All ClothOff AI comparisons</a>
-      <div class="post-meta"><span>{post.data.category}</span><span>{post.data.readTime}</span></div>
+      <div class="post-meta"><span>{post.data.category}</span><time datetime={post.data.publishDate.toISOString().slice(0,10)}>{post.data.publishDate.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})}</time><span>{post.data.readTime}</span></div>
       <h1>{post.data.title}</h1><p>{post.data.description}</p>
       <div class="article-author"><span class="brand-mark"><Icon name="shield" /></span><div><strong>{site.author}</strong><small>Independent, consent-first editorial comparison</small></div></div>
     </header>
