@@ -1,0 +1,35 @@
+{
+  "domain": "clothoffai.fun",
+  "slug": "outfit-preview-pocket-placement",
+  "reviewedAt": "2026-12-19T15:50:23.059Z",
+  "releaseAt": "2027-01-21T16:18:48.000Z",
+  "contentSha256": "78f8e764fff85efb4ffb0d165062ea7f755b7ae6c5621102f1b6f924fd9c999a",
+  "bodyWords": 1064,
+  "sources": [
+    {
+      "name": "ImageMagick | Command-line Options",
+      "url": "https://imagemagick.org/script/command-line-options.php",
+      "checkedAt": "2026-12-19T15:15:04.121Z",
+      "supports": "ImageMagick documents geometry, drawing, composite and resize operations. The tutorial is editor independent."
+    },
+    {
+      "name": "Image file type and format guide - Media | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types",
+      "checkedAt": "2026-12-19T15:15:17.313Z",
+      "supports": "MDN documents PNG as a choice for precise lines and JPEG as a lossy format."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "A garment-only design exercise with normalized measurements and a paper alternative. No person or private photograph is needed.",
+    "wordCount": 1064
+  },
+  "readerTask": "How can I compare two pocket designs without an outfit edit changing the rest of the jacket?",
+  "illustration": {
+    "path": "public/assets/editorial-outfit-preview-pocket-placement.webp",
+    "sha256": "f176b98996c3274d83f0fe1f67c4d873f58e6d615b4a48f07c40142b26108f15",
+    "alt": "In a drawing four hundred pixels wide the pocket is one hundred pixels across. Move it by twenty pixels without changing the opening.",
+    "originalSha256": "fcffdb7c78cfbf949c831d921df97b4719fe6cd3d6bf047eecf9162ffca2f06f"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

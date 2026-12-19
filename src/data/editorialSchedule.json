@@ -362,6 +362,31 @@
           "https://www.adobe.com/creativecloud/photography/discover/portrait-photography.html"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "outfit-preview-pocket-placement",
+      "title": "Will a Pocket Change the Look of Your Jacket?",
+      "readerQuestion": "How can I compare two pocket designs without an outfit edit changing the rest of the jacket?",
+      "releaseAt": "2027-01-21T16:18:48.000Z",
+      "notBefore": "2027-01-21T16:18:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "78f8e764fff85efb4ffb0d165062ea7f755b7ae6c5621102f1b6f924fd9c999a",
+      "wordCount": 1064,
+      "editorialIntent": "Compare pocket position, angle and contrast on a fully clothed jacket sketch. Keep the same scale and check the actual garment before ordering.",
+      "sources": [
+        [
+          "ImageMagick | Command-line Options",
+          "https://imagemagick.org/script/command-line-options.php"
+        ],
+        [
+          "Image file type and format guide - Media | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
