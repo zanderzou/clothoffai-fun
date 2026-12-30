@@ -782,6 +782,140 @@
       ],
       "observations": [],
       "certificateDigest": "c4aeadc865f44d0d7bb9091a8dd72f94d8866a2213aef782246a9f019353b8f2"
+    },
+    "stripe-match-shirt-seams-outfit": {
+      "schemaVersion": 1,
+      "domain": "clothoffai.fun",
+      "slug": "stripe-match-shirt-seams-outfit",
+      "order": 16,
+      "releaseAt": "2027-01-28T16:18:48.000Z",
+      "activationAt": "2027-01-28T16:18:48.000Z",
+      "contentSha256": "ba4ed027ecb4dfbd565d6c47ce6ac39c031e17a71f5f461d3a8efdd28413c113",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:55:59.271Z",
+      "factsCheckedAt": "2026-12-30T00:55:59.271Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Seamwork, 10 Tips for Matching Plaids and Stripes",
+          "url": "https://www.seamwork.com/fabric-guides/10-tips-for-matching-plaids-and-stripes",
+          "checkedAt": "2026-12-30T00:49:06.000Z",
+          "supports": "Selecting visible seams for pattern matching and intentional bias details.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/stripe-match-shirt-seams-outfit.json",
+              "sha256": "888ca91288f62a50bbfc940a3746699341c26dd1fec27ac10160190df9bbec7c"
+            }
+          ]
+        },
+        {
+          "name": "Seamwork, Matching Stripes Like a Pro",
+          "url": "https://www.seamwork.com/sewing-tutorials/matching-stripes-like-a-pro",
+          "checkedAt": "2026-12-30T00:49:06.000Z",
+          "supports": "Pattern placement and matching garment pieces.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/stripe-match-shirt-seams-outfit.json",
+              "sha256": "888ca91288f62a50bbfc940a3746699341c26dd1fec27ac10160190df9bbec7c"
+            }
+          ]
+        },
+        {
+          "name": "Shopify, Clothing Photography: How to Photograph Clothes",
+          "url": "https://www.shopify.com/blog/clothing-photography",
+          "checkedAt": "2026-12-30T00:07:31.000Z",
+          "supports": "Flat lays from above and combining full views with detail photographs.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/stripe-match-shirt-seams-outfit.json",
+              "sha256": "888ca91288f62a50bbfc940a3746699341c26dd1fec27ac10160190df9bbec7c"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "7675d571b78bcde8359b051d4a40c069bd8d10f58cb471041155ddd635495ede"
+    },
+    "coat-drape-standing-seated-outfit": {
+      "schemaVersion": 1,
+      "domain": "clothoffai.fun",
+      "slug": "coat-drape-standing-seated-outfit",
+      "order": 17,
+      "releaseAt": "2027-02-04T16:18:48.000Z",
+      "activationAt": "2027-02-04T16:18:48.000Z",
+      "contentSha256": "cbd527f36b0f0d726d0a0131ce7fe9dbd0aeeb6a2086a20ca76bfe894aba6669",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:55:59.353Z",
+      "factsCheckedAt": "2026-12-30T00:55:59.353Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Seamwork, How to Buy Fabric Online: Weight and Drape",
+          "url": "https://www.seamwork.com/fabric-guides/how-to-buy-fabric-online-know-your-terms-weight-and-drape",
+          "checkedAt": "2026-12-30T00:49:06.000Z",
+          "supports": "Fabric weight and the way material hangs are distinct attributes.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/coat-drape-standing-seated-outfit.json",
+              "sha256": "0ae1bdeb2605004e860e54b928f38590bfa5f2faaebf968e34130f3de1a61ca5"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, Tips for effective hand poses and sitting poses",
+          "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+          "checkedAt": "2026-12-30T00:23:05.000Z",
+          "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/coat-drape-standing-seated-outfit.json",
+              "sha256": "0ae1bdeb2605004e860e54b928f38590bfa5f2faaebf968e34130f3de1a61ca5"
+            }
+          ]
+        },
+        {
+          "name": "Shopify, Clothing Photography: How to Photograph Clothes",
+          "url": "https://www.shopify.com/blog/clothing-photography",
+          "checkedAt": "2026-12-30T00:07:31.000Z",
+          "supports": "Flat lays from above and combining full views with detail photographs.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/coat-drape-standing-seated-outfit.json",
+              "sha256": "0ae1bdeb2605004e860e54b928f38590bfa5f2faaebf968e34130f3de1a61ca5"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "eba3693003331f0f0b4144bb53d57572c2e94d9245e2cadfb6e5af46b2594e50"
     }
   },
   "activationReceipts": {

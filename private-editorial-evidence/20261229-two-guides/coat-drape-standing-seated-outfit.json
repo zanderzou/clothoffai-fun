@@ -1,0 +1,41 @@
+{
+  "domain": "clothoffai.fun",
+  "slug": "coat-drape-standing-seated-outfit",
+  "reviewedAt": "2026-12-30T00:55:59.353Z",
+  "releaseAt": "2027-02-04T16:18:48.000Z",
+  "contentSha256": "cbd527f36b0f0d726d0a0131ce7fe9dbd0aeeb6a2086a20ca76bfe894aba6669",
+  "bodyWords": 1076,
+  "sources": [
+    {
+      "name": "Seamwork, How to Buy Fabric Online: Weight and Drape",
+      "url": "https://www.seamwork.com/fabric-guides/how-to-buy-fabric-online-know-your-terms-weight-and-drape",
+      "checkedAt": "2026-12-30T00:49:06.000Z",
+      "supports": "Fabric weight and the way material hangs are distinct attributes."
+    },
+    {
+      "name": "Adobe, Tips for effective hand poses and sitting poses",
+      "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+      "checkedAt": "2026-12-30T00:23:05.000Z",
+      "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition."
+    },
+    {
+      "name": "Shopify, Clothing Photography: How to Photograph Clothes",
+      "url": "https://www.shopify.com/blog/clothing-photography",
+      "checkedAt": "2026-12-30T00:07:31.000Z",
+      "supports": "Flat lays from above and combining full views with detail photographs."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Uses own clothing and a local comparison only. Observes panel continuity over a seat and fastening differences, separates drape from weight and wearability. No garment removal or external uploads.",
+    "wordCount": 1076
+  },
+  "readerTask": "Which changes in a seated coat preview are plausible folds and which suggest the drawing changed the garment?",
+  "illustration": {
+    "path": "public/assets/editorial-coat-drape-standing-seated-outfit.webp",
+    "sha256": "f24b488a9b371900cdae0cf748818e1c1cc7391ec4d7b601b584de5d7be4a85c",
+    "alt": "Side sketches of the same blue coat show a long hanging panel when standing and a turn over the lap when seated. The gold pocket stays with the cloth.",
+    "originalSha256": "3491fce21f4c05b9301fd7eca7976283809f69aabc0277e3093cdc98ab57660a"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

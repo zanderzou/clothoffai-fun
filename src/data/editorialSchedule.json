@@ -387,6 +387,64 @@
           "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "stripe-match-shirt-seams-outfit",
+      "title": "Should the Stripes Meet at That Shirt Seam?",
+      "readerQuestion": "How can I tell whether a striped shirt in my outfit sketch has a real mismatch or an intentional change at a seam?",
+      "releaseAt": "2027-01-28T16:18:48.000Z",
+      "notBefore": "2027-01-28T16:18:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "ba4ed027ecb4dfbd565d6c47ce6ac39c031e17a71f5f461d3a8efdd28413c113",
+      "wordCount": 1066,
+      "editorialIntent": "Use your own striped shirt to check the front, side seams and pocket of a fully clothed outfit preview. Recognize a deliberate change of direction.",
+      "sources": [
+        [
+          "Seamwork, 10 Tips for Matching Plaids and Stripes",
+          "https://www.seamwork.com/fabric-guides/10-tips-for-matching-plaids-and-stripes"
+        ],
+        [
+          "Seamwork, Matching Stripes Like a Pro",
+          "https://www.seamwork.com/sewing-tutorials/matching-stripes-like-a-pro"
+        ],
+        [
+          "Shopify, Clothing Photography: How to Photograph Clothes",
+          "https://www.shopify.com/blog/clothing-photography"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "coat-drape-standing-seated-outfit",
+      "title": "How a Coat Changes Shape When You Sit Down",
+      "readerQuestion": "Which changes in a seated coat preview are plausible folds and which suggest the drawing changed the garment?",
+      "releaseAt": "2027-02-04T16:18:48.000Z",
+      "notBefore": "2027-02-04T16:18:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "cbd527f36b0f0d726d0a0131ce7fe9dbd0aeeb6a2086a20ca76bfe894aba6669",
+      "wordCount": 1076,
+      "editorialIntent": "Compare a coat in two fully clothed outfit sketches. Track a pocket, the lap and the back panel to see how the fabric changes position.",
+      "sources": [
+        [
+          "Seamwork, How to Buy Fabric Online: Weight and Drape",
+          "https://www.seamwork.com/fabric-guides/how-to-buy-fabric-online-know-your-terms-weight-and-drape"
+        ],
+        [
+          "Adobe, Tips for effective hand poses and sitting poses",
+          "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html"
+        ],
+        [
+          "Shopify, Clothing Photography: How to Photograph Clothes",
+          "https://www.shopify.com/blog/clothing-photography"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

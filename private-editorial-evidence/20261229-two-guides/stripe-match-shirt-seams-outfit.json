@@ -1,0 +1,41 @@
+{
+  "domain": "clothoffai.fun",
+  "slug": "stripe-match-shirt-seams-outfit",
+  "reviewedAt": "2026-12-30T00:55:59.271Z",
+  "releaseAt": "2027-01-28T16:18:48.000Z",
+  "contentSha256": "ba4ed027ecb4dfbd565d6c47ce6ac39c031e17a71f5f461d3a8efdd28413c113",
+  "bodyWords": 1066,
+  "sources": [
+    {
+      "name": "Seamwork, 10 Tips for Matching Plaids and Stripes",
+      "url": "https://www.seamwork.com/fabric-guides/10-tips-for-matching-plaids-and-stripes",
+      "checkedAt": "2026-12-30T00:49:06.000Z",
+      "supports": "Selecting visible seams for pattern matching and intentional bias details."
+    },
+    {
+      "name": "Seamwork, Matching Stripes Like a Pro",
+      "url": "https://www.seamwork.com/sewing-tutorials/matching-stripes-like-a-pro",
+      "checkedAt": "2026-12-30T00:49:06.000Z",
+      "supports": "Pattern placement and matching garment pieces."
+    },
+    {
+      "name": "Shopify, Clothing Photography: How to Photograph Clothes",
+      "url": "https://www.shopify.com/blog/clothing-photography",
+      "checkedAt": "2026-12-30T00:07:31.000Z",
+      "supports": "Flat lays from above and combining full views with detail photographs."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Consent-first guidance limited to a personal fully clothed reference, own garment and local drawing. Compares stripe sequence and overlap with actual construction. No fit or service test claims.",
+    "wordCount": 1066
+  },
+  "readerTask": "How can I tell whether a striped shirt in my outfit sketch has a real mismatch or an intentional change at a seam?",
+  "illustration": {
+    "path": "public/assets/editorial-stripe-match-shirt-seams-outfit.webp",
+    "sha256": "b74c83c0002cf6fd2a82d905f4fb9017be6da235ff8cc7bb01bd4e2f0f53ef9b",
+    "alt": "Three diagrams show a stripe continuing across a seam, a shifted stripe and an intentionally diagonal panel. The garment reference decides which is correct.",
+    "originalSha256": "914a087c826c678028d389a39d3843d731a8b50fb5a073383de12451cefd5aec"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
